@@ -1,0 +1,17 @@
+google Cloud commands used 
+
+gcloud init 
+
+gcloud config set project transcript-insights-501112
+
+gcloud config set compute/region us-central1
+
+verify all the information to the cloud 
+gcloud config list
+
+
+create the service account. Run these in your terminal one at a time:
+
+gcloud iam service-accounts create transcript-insights-sa \
+  --display-name="Transcript Insights Service Account" \
+  --project=transcript-insights-501112
